@@ -1265,7 +1265,7 @@ export class Lightbox {
     document.removeEventListener('keydown', this.handleKeydown);
 
     if (this.previouslyFocusedEl) {
-      this.previouslyFocusedEl.focus();
+      this.previouslyFocusedEl.focus({ preventScroll: true });
       this.previouslyFocusedEl = null;
     }
 
